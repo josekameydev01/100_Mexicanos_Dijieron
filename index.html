@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>100 Mexicanos Dijeron - Navidad</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🎄 100 Mexicanos Dijeron 🎄</h1>
+      <p id="round-info">Ronda 1</p>
+    </header>
+
+    <section class="instructions">
+      <h3>Instrucciones</h3>
+      <p>
+        Presiona "Iniciar Juego" para comenzar. Cada equipo responde una pregunta por ronda.
+        Si aciertas, sumas puntos según la respuesta y el multiplicador de la ronda.
+        Si fallas, se agrega una ✖ (tache). Al llegar a 3 taches, el turno pasa al otro equipo.
+        También puedes presionar "Mostrar Respuestas" para revelar las respuestas correctas.
+      </p>
+    </section>
+
+    <section class="scoreboard">
+      <div class="team">
+        <h2>Equipo A</h2>
+        <span id="score-a">0</span>
+      </div>
+      <div class="team">
+        <h2>Equipo B</h2>
+        <span id="score-b">0</span>
+      </div>
+    </section>
+
+    <section class="question">
+      <h2 id="question-text">Presiona Iniciar</h2>
+    </section>
+
+    <section class="answers" id="answers-board"></section>
+
+    <section class="controls">
+      <input type="text" id="answer-input" placeholder="Escribe una respuesta">
+      <button id="submit-answer">Responder</button>
+      <button id="show-answers">Mostrar Respuestas</button>
+    </section>
+
+    <section class="strikes">
+      <span class="strike">✖</span>
+      <span class="strike">✖</span>
+      <span class="strike">✖</span>
+    </section>
+
+    <footer>
+      <button id="start-game">Iniciar Juego</button>
+      <button id="reset-game">Reiniciar Juego</button>
+    </footer>
+  </div>
+
+<script type="module" src="js/data.js"></script>
+<script type="module" src="js/ui.js"></script>
+<script type="module" src="js/game.js"></script>
+
+</body>
+</html>

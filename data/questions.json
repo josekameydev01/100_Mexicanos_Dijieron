@@ -1,0 +1,1495 @@
+[
+    {
+        "question": "Un país famoso por sus playas",
+        "answers": [
+            { "text": "México", "points": 50 },
+            { "text": "Brasil", "points": 40 },
+            { "text": "España", "points": 38 },
+            { "text": "Tailandia", "points": 35 },
+            { "text": "Estados Unidos", "points": 30 },
+            { "text": "Francia", "points": 25 },
+            { "text": "Italia", "points": 20 },
+            { "text": "Australia", "points": 15 },
+            { "text": "Filipinas", "points": 10 },
+            { "text": "Grecia", "points": 5 }
+        ]
+    },
+    {
+        "question": "Un animal que podrías ver en un zoológico",
+        "answers": [
+            { "text": "León", "points": 50 },
+            { "text": "Elefante", "points": 45 },
+            { "text": "Jirafa", "points": 40 },
+            { "text": "Mono", "points": 35 },
+            { "text": "Tigre", "points": 30 },
+            { "text": "Cebra", "points": 25 },
+            { "text": "Rinoceronte", "points": 20 },
+            { "text": "Oso", "points": 15 },
+            { "text": "Pingüino", "points": 10 },
+            { "text": "Hipopótamo", "points": 5 }
+        ]
+    },
+    {
+        "question": "Una comida rápida popular",
+        "answers": [
+            { "text": "Pizza", "points": 50 },
+            { "text": "Hamburguesa", "points": 45 },
+            { "text": "Tacos", "points": 40 },
+            { "text": "Hot dog", "points": 35 },
+            { "text": "Alitas", "points": 30 },
+            { "text": "Nachos", "points": 25 },
+            { "text": "Sandwich", "points": 20 },
+            { "text": "Quesadilla", "points": 15 },
+            { "text": "Burrito", "points": 10 },
+            { "text": "Papas fritas", "points": 5 }
+        ]
+    },
+    {
+        "question": "Un deporte popular",
+        "answers": [
+            { "text": "Fútbol", "points": 50 },
+            { "text": "Básquetbol", "points": 45 },
+            { "text": "Beisbol", "points": 40 },
+            { "text": "Tenis", "points": 35 },
+            { "text": "Natación", "points": 30 },
+            { "text": "Atletismo", "points": 25 },
+            { "text": "Boxeo", "points": 20 },
+            { "text": "Golf", "points": 15 },
+            { "text": "Volibol", "points": 10 },
+            { "text": "Ciclismo", "points": 5 }
+        ]
+    },
+    {
+        "question": "Una fruta que suele ser dulce",
+        "answers": [
+            { "text": "Mango", "points": 50 },
+            { "text": "Fresa", "points": 45 },
+            { "text": "Sandía", "points": 40 },
+            { "text": "Piña", "points": 35 },
+            { "text": "Manzana", "points": 30 },
+            { "text": "Plátano", "points": 25 },
+            { "text": "Uva", "points": 20 },
+            { "text": "Melón", "points": 15 },
+            { "text": "Durazno", "points": 10 },
+            { "text": "Cereza", "points": 5 }
+        ]
+    },
+    {
+        "question": "Una red social popular",
+        "answers": [
+            { "text": "Facebook", "points": 50 },
+            { "text": "Instagram", "points": 45 },
+            { "text": "TikTok", "points": 40 },
+            { "text": "YouTube", "points": 35 },
+            { "text": "WhatsApp", "points": 30 },
+            { "text": "Twitter / X", "points": 25 },
+            { "text": "Snapchat", "points": 20 },
+            { "text": "LinkedIn", "points": 15 },
+            { "text": "Pinterest", "points": 10 },
+            { "text": "Reddit", "points": 5 }
+        ]
+    },
+    {
+        "question": "Un instrumento musical",
+        "answers": [
+            { "text": "Guitarra", "points": 50 },
+            { "text": "Piano", "points": 45 },
+            { "text": "Batería", "points": 40 },
+            { "text": "Violín", "points": 35 },
+            { "text": "Saxofón", "points": 30 },
+            { "text": "Flauta", "points": 25 },
+            { "text": "Trompeta", "points": 20 },
+            { "text": "Teclado", "points": 15 },
+            { "text": "Ukelele", "points": 10 },
+            { "text": "Tambor", "points": 5 }
+        ]
+    },
+    {
+        "question": "Un color del arcoíris",
+        "answers": [
+            { "text": "Rojo", "points": 50 },
+            { "text": "Naranja", "points": 45 },
+            { "text": "Amarillo", "points": 40 },
+            { "text": "Verde", "points": 35 },
+            { "text": "Azul", "points": 30 },
+            { "text": "Índigo", "points": 25 },
+            { "text": "Violeta", "points": 20 },
+            { "text": "Blanco", "points": 15 },
+            { "text": "Negro", "points": 10 },
+            { "text": "Rosado", "points": 5 }
+        ]
+    },
+    {
+        "question": "Una profesión común",
+        "answers": [
+            { "text": "Doctor", "points": 50 },
+            { "text": "Maestro", "points": 45 },
+            { "text": "Ingeniero", "points": 40 },
+            { "text": "Abogado", "points": 35 },
+            { "text": "Enfermera", "points": 30 },
+            { "text": "Policía", "points": 25 },
+            { "text": "Chef", "points": 20 },
+            { "text": "Arquitecto", "points": 15 },
+            { "text": "Contador", "points": 10 },
+            { "text": "Piloto", "points": 5 }
+        ]
+    },
+    {
+        "question": "Un lugar turístico famoso",
+        "answers": [
+            { "text": "Taj Mahal", "points": 50 },
+            { "text": "Eiffel Tower", "points": 45 },
+            { "text": "Gran Muralla China", "points": 40 },
+            { "text": "Machu Picchu", "points": 35 },
+            { "text": "Statue of Liberty", "points": 30 },
+            { "text": "Cristo Redentor", "points": 25 },
+            { "text": "Chichén Itzá", "points": 20 },
+            { "text": "Pirámides de Giza", "points": 15 },
+            { "text": "Santorini", "points": 10 },
+            { "text": "Cancún", "points": 5 }
+        ]
+    },
+    {
+    "question": "Un postre popular",
+    "answers": [
+        { "text": "Chocolate", "points": 50 },
+        { "text": "Helado", "points": 45 },
+        { "text": "Pastel", "points": 40 },
+        { "text": "Galletas", "points": 35 },
+        { "text": "Flan", "points": 30 },
+        { "text": "Donas", "points": 25 },
+        { "text": "Brownie", "points": 20 },
+        { "text": "Pay", "points": 15 },
+        { "text": "Churros", "points": 10 },
+        { "text": "Gelatina", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal de granja",
+    "answers": [
+        { "text": "Vaca", "points": 50 },
+        { "text": "Gallina", "points": 45 },
+        { "text": "Cerdo", "points": 40 },
+        { "text": "Caballo", "points": 35 },
+        { "text": "Oveja", "points": 30 },
+        { "text": "Cabra", "points": 25 },
+        { "text": "Pato", "points": 20 },
+        { "text": "Ganso", "points": 15 },
+        { "text": "Conejo", "points": 10 },
+        { "text": "Burro", "points": 5 }
+    ]
+},
+{
+    "question": "Una bebida popular",
+    "answers": [
+        { "text": "Agua", "points": 50 },
+        { "text": "Café", "points": 45 },
+        { "text": "Refresco", "points": 40 },
+        { "text": "Jugo", "points": 35 },
+        { "text": "Té", "points": 30 },
+        { "text": "Leche", "points": 25 },
+        { "text": "Cerveza", "points": 20 },
+        { "text": "Vino", "points": 15 },
+        { "text": "Smoothie", "points": 10 },
+        { "text": "Chocolate caliente", "points": 5 }
+    ]
+},
+{
+    "question": "Un instrumento de percusión",
+    "answers": [
+        { "text": "Batería", "points": 50 },
+        { "text": "Tambor", "points": 45 },
+        { "text": "Cajón", "points": 40 },
+        { "text": "Xilófono", "points": 35 },
+        { "text": "Triángulo", "points": 30 },
+        { "text": "Maracas", "points": 25 },
+        { "text": "Cencerro", "points": 20 },
+        { "text": "Pandereta", "points": 15 },
+        { "text": "Timbales", "points": 10 },
+        { "text": "Platillos", "points": 5 }
+    ]
+},
+{
+    "question": "Una ciudad famosa por su comida",
+    "answers": [
+        { "text": "Ciudad de México", "points": 50 },
+        { "text": "París", "points": 45 },
+        { "text": "Roma", "points": 40 },
+        { "text": "Tokio", "points": 35 },
+        { "text": "Barcelona", "points": 30 },
+        { "text": "Nueva York", "points": 25 },
+        { "text": "Bangkok", "points": 20 },
+        { "text": "Lima", "points": 15 },
+        { "text": "Estambul", "points": 10 },
+        { "text": "Marrakech", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal salvaje de África",
+    "answers": [
+        { "text": "León", "points": 50 },
+        { "text": "Elefante", "points": 45 },
+        { "text": "Cebra", "points": 40 },
+        { "text": "Jirafa", "points": 35 },
+        { "text": "Hipopótamo", "points": 30 },
+        { "text": "Rinoceronte", "points": 25 },
+        { "text": "Hiena", "points": 20 },
+        { "text": "Guepardo", "points": 15 },
+        { "text": "Búfalo", "points": 10 },
+        { "text": "Suricato", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de música popular",
+    "answers": [
+        { "text": "Pop", "points": 50 },
+        { "text": "Rock", "points": 45 },
+        { "text": "Reggaetón", "points": 40 },
+        { "text": "Hip Hop", "points": 35 },
+        { "text": "Jazz", "points": 30 },
+        { "text": "Blues", "points": 25 },
+        { "text": "Electrónica", "points": 20 },
+        { "text": "Country", "points": 15 },
+        { "text": "Salsa", "points": 10 },
+        { "text": "Reggae", "points": 5 }
+    ]
+},
+{
+    "question": "Un planeta del sistema solar",
+    "answers": [
+        { "text": "Mercurio", "points": 50 },
+        { "text": "Venus", "points": 45 },
+        { "text": "Tierra", "points": 40 },
+        { "text": "Marte", "points": 35 },
+        { "text": "Júpiter", "points": 30 },
+        { "text": "Saturno", "points": 25 },
+        { "text": "Urano", "points": 20 },
+        { "text": "Neptuno", "points": 15 },
+        { "text": "Plutón", "points": 10 },
+        { "text": "Ceres", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en el océano",
+    "answers": [
+        { "text": "Delfín", "points": 50 },
+        { "text": "Tiburón", "points": 45 },
+        { "text": "Ballena", "points": 40 },
+        { "text": "Pulpo", "points": 35 },
+        { "text": "Tortuga", "points": 30 },
+        { "text": "Medusa", "points": 25 },
+        { "text": "Estrella de mar", "points": 20 },
+        { "text": "Caballito de mar", "points": 15 },
+        { "text": "Foca", "points": 10 },
+        { "text": "Pingüino", "points": 5 }
+    ]
+},
+{
+    "question": "Un personaje famoso de Disney",
+    "answers": [
+        { "text": "Mickey Mouse", "points": 50 },
+        { "text": "Minnie Mouse", "points": 45 },
+        { "text": "Donald", "points": 40 },
+        { "text": "Goofy", "points": 35 },
+        { "text": "Elsa", "points": 30 },
+        { "text": "Anna", "points": 25 },
+        { "text": "Ariel", "points": 20 },
+        { "text": "Simba", "points": 15 },
+        { "text": "Buzz Lightyear", "points": 10 },
+        { "text": "Woody", "points": 5 }
+    ]
+},
+{
+    "question": "Un deporte olímpico",
+    "answers": [
+        { "text": "Atletismo", "points": 50 },
+        { "text": "Natación", "points": 45 },
+        { "text": "Gimnasia", "points": 40 },
+        { "text": "Fútbol", "points": 35 },
+        { "text": "Boxeo", "points": 30 },
+        { "text": "Tenis", "points": 25 },
+        { "text": "Ciclismo", "points": 20 },
+        { "text": "Voleibol", "points": 15 },
+        { "text": "Esgrima", "points": 10 },
+        { "text": "Halterofilia", "points": 5 }
+    ]
+},
+{
+    "question": "Una verdura común",
+    "answers": [
+        { "text": "Tomate", "points": 50 },
+        { "text": "Zanahoria", "points": 45 },
+        { "text": "Lechuga", "points": 40 },
+        { "text": "Cebolla", "points": 35 },
+        { "text": "Pepino", "points": 30 },
+        { "text": "Brócoli", "points": 25 },
+        { "text": "Pimiento", "points": 20 },
+        { "text": "Espinaca", "points": 15 },
+        { "text": "Ajo", "points": 10 },
+        { "text": "Coliflor", "points": 5 }
+    ]
+},
+{
+    "question": "Una película animada famosa",
+    "answers": [
+        { "text": "Frozen", "points": 50 },
+        { "text": "Toy Story", "points": 45 },
+        { "text": "El Rey León", "points": 40 },
+        { "text": "Buscando a Nemo", "points": 35 },
+        { "text": "Shrek", "points": 30 },
+        { "text": "La Sirenita", "points": 25 },
+        { "text": "Coco", "points": 20 },
+        { "text": "Aladdín", "points": 15 },
+        { "text": "Enredados", "points": 10 },
+        { "text": "Ratatouille", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal de compañía",
+    "answers": [
+        { "text": "Perro", "points": 50 },
+        { "text": "Gato", "points": 45 },
+        { "text": "Pez", "points": 40 },
+        { "text": "Hámster", "points": 35 },
+        { "text": "Conejo", "points": 30 },
+        { "text": "Periquito", "points": 25 },
+        { "text": "Tortuga", "points": 20 },
+        { "text": "Cobaya", "points": 15 },
+        { "text": "Loro", "points": 10 },
+        { "text": "Iguana", "points": 5 }
+    ]
+},
+{
+    "question": "Un postre mexicano",
+    "answers": [
+        { "text": "Churros", "points": 50 },
+        { "text": "Tres leches", "points": 45 },
+        { "text": "Flan", "points": 40 },
+        { "text": "Cajeta", "points": 35 },
+        { "text": "Alegrías", "points": 30 },
+        { "text": "Pan de muerto", "points": 25 },
+        { "text": "Dulce de leche", "points": 20 },
+        { "text": "Capirotada", "points": 15 },
+        { "text": "Paleta de hielo", "points": 10 },
+        { "text": "Arroz con leche", "points": 5 }
+    ]
+},
+{
+    "question": "Un planeta gigante",
+    "answers": [
+        { "text": "Júpiter", "points": 50 },
+        { "text": "Saturno", "points": 45 },
+        { "text": "Urano", "points": 40 },
+        { "text": "Neptuno", "points": 35 },
+        { "text": "Marte", "points": 30 },
+        { "text": "Tierra", "points": 25 },
+        { "text": "Venus", "points": 20 },
+        { "text": "Mercurio", "points": 15 },
+        { "text": "Plutón", "points": 10 },
+        { "text": "Ceres", "points": 5 }
+    ]
+},
+{
+    "question": "Una bebida caliente",
+    "answers": [
+        { "text": "Café", "points": 50 },
+        { "text": "Té", "points": 45 },
+        { "text": "Chocolate caliente", "points": 40 },
+        { "text": "Capuchino", "points": 35 },
+        { "text": "Latte", "points": 30 },
+        { "text": "Matcha", "points": 25 },
+        { "text": "Chocolate con leche", "points": 20 },
+        { "text": "Infusión de hierbas", "points": 15 },
+        { "text": "Café americano", "points": 10 },
+        { "text": "Espresso", "points": 5 }
+    ]
+},
+{
+    "question": "Un juego de mesa famoso",
+    "answers": [
+        { "text": "Monopoly", "points": 50 },
+        { "text": "Ajedrez", "points": 45 },
+        { "text": "Scrabble", "points": 40 },
+        { "text": "Ludo", "points": 35 },
+        { "text": "Uno", "points": 30 },
+        { "text": "Jenga", "points": 25 },
+        { "text": "Clue / Cluedo", "points": 20 },
+        { "text": "Dominó", "points": 15 },
+        { "text": "Risk", "points": 10 },
+        { "text": "Parchís", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vuela",
+    "answers": [
+        { "text": "Águila", "points": 50 },
+        { "text": "Murciélago", "points": 45 },
+        { "text": "Paloma", "points": 40 },
+        { "text": "Loro", "points": 35 },
+        { "text": "Búho", "points": 30 },
+        { "text": "Colibrí", "points": 25 },
+        { "text": "Gaviota", "points": 20 },
+        { "text": "Faisán", "points": 15 },
+        { "text": "Pingüino (no vuela)", "points": 10 },
+        { "text": "Ánade", "points": 5 }
+    ]
+},
+{
+    "question": "Un objeto de la escuela",
+    "answers": [
+        { "text": "Cuaderno", "points": 50 },
+        { "text": "Lápiz", "points": 45 },
+        { "text": "Mochila", "points": 40 },
+        { "text": "Borrador", "points": 35 },
+        { "text": "Pluma", "points": 30 },
+        { "text": "Regla", "points": 25 },
+        { "text": "Tijeras", "points": 20 },
+        { "text": "Colores", "points": 15 },
+        { "text": "Carpeta", "points": 10 },
+        { "text": "Marcador", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en la selva",
+    "answers": [
+        { "text": "Mono", "points": 50 },
+        { "text": "Tigre", "points": 45 },
+        { "text": "Elefante", "points": 40 },
+        { "text": "Jaguar", "points": 35 },
+        { "text": "Serpiente", "points": 30 },
+        { "text": "Loro", "points": 25 },
+        { "text": "Oso pardo", "points": 20 },
+        { "text": "Pantera", "points": 15 },
+        { "text": "Cocodrilo", "points": 10 },
+        { "text": "Rana", "points": 5 }
+    ]
+},
+{
+    "question": "Una comida rápida internacional",
+    "answers": [
+        { "text": "Pizza", "points": 50 },
+        { "text": "Hamburguesa", "points": 45 },
+        { "text": "Tacos", "points": 40 },
+        { "text": "Hot dog", "points": 35 },
+        { "text": "Sushi", "points": 30 },
+        { "text": "Kebab", "points": 25 },
+        { "text": "Sandwich", "points": 20 },
+        { "text": "Nuggets", "points": 15 },
+        { "text": "Pasta rápida", "points": 10 },
+        { "text": "Alitas", "points": 5 }
+    ]
+},
+{
+    "question": "Un planeta del sistema solar",
+    "answers": [
+        { "text": "Mercurio", "points": 50 },
+        { "text": "Venus", "points": 45 },
+        { "text": "Tierra", "points": 40 },
+        { "text": "Marte", "points": 35 },
+        { "text": "Júpiter", "points": 30 },
+        { "text": "Saturno", "points": 25 },
+        { "text": "Urano", "points": 20 },
+        { "text": "Neptuno", "points": 15 },
+        { "text": "Plutón", "points": 10 },
+        { "text": "Ceres", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de transporte",
+    "answers": [
+        { "text": "Auto", "points": 50 },
+        { "text": "Bicicleta", "points": 45 },
+        { "text": "Avión", "points": 40 },
+        { "text": "Tren", "points": 35 },
+        { "text": "Barco", "points": 30 },
+        { "text": "Motocicleta", "points": 25 },
+        { "text": "Autobús", "points": 20 },
+        { "text": "Triciclo", "points": 15 },
+        { "text": "Tranvía", "points": 10 },
+        { "text": "Submarino", "points": 5 }
+    ]
+},
+{
+    "question": "Un país de Europa",
+    "answers": [
+        { "text": "España", "points": 50 },
+        { "text": "Francia", "points": 45 },
+        { "text": "Italia", "points": 40 },
+        { "text": "Alemania", "points": 35 },
+        { "text": "Reino Unido", "points": 30 },
+        { "text": "Países Bajos", "points": 25 },
+        { "text": "Portugal", "points": 20 },
+        { "text": "Suiza", "points": 15 },
+        { "text": "Grecia", "points": 10 },
+        { "text": "Suecia", "points": 5 }
+    ]
+},
+{
+    "question": "Un personaje de caricatura",
+    "answers": [
+        { "text": "Bob Esponja", "points": 50 },
+        { "text": "Mickey Mouse", "points": 45 },
+        { "text": "Pato Donald", "points": 40 },
+        { "text": "Homero Simpson", "points": 35 },
+        { "text": "Tom", "points": 30 },
+        { "text": "Jerry", "points": 25 },
+        { "text": "Dora la Exploradora", "points": 20 },
+        { "text": "Bugs Bunny", "points": 15 },
+        { "text": "Popeye", "points": 10 },
+        { "text": "Scooby-Doo", "points": 5 }
+    ]
+},
+{
+    "question": "Una fruta tropical",
+    "answers": [
+        { "text": "Mango", "points": 50 },
+        { "text": "Piña", "points": 45 },
+        { "text": "Papaya", "points": 40 },
+        { "text": "Banana", "points": 35 },
+        { "text": "Coco", "points": 30 },
+        { "text": "Maracuyá", "points": 25 },
+        { "text": "Guayaba", "points": 20 },
+        { "text": "Kiwi", "points": 15 },
+        { "text": "Fresa", "points": 10 },
+        { "text": "Litchi", "points": 5 }
+    ]
+},
+{
+    "question": "Un elemento de la naturaleza",
+    "answers": [
+        { "text": "Agua", "points": 50 },
+        { "text": "Fuego", "points": 45 },
+        { "text": "Tierra", "points": 40 },
+        { "text": "Aire", "points": 35 },
+        { "text": "Hielo", "points": 30 },
+        { "text": "Luz", "points": 25 },
+        { "text": "Sombra", "points": 20 },
+        { "text": "Rayo", "points": 15 },
+        { "text": "Nieve", "points": 10 },
+        { "text": "Arena", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que se encuentra en la granja",
+    "answers": [
+        { "text": "Vaca", "points": 50 },
+        { "text": "Cerdo", "points": 45 },
+        { "text": "Gallina", "points": 40 },
+        { "text": "Caballo", "points": 35 },
+        { "text": "Oveja", "points": 30 },
+        { "text": "Cabra", "points": 25 },
+        { "text": "Pato", "points": 20 },
+        { "text": "Ganso", "points": 15 },
+        { "text": "Conejo", "points": 10 },
+        { "text": "Burro", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en el desierto",
+    "answers": [
+        { "text": "Camello", "points": 50 },
+        { "text": "Serpiente", "points": 45 },
+        { "text": "Escorpión", "points": 40 },
+        { "text": "Zorro del desierto", "points": 35 },
+        { "text": "Lagarto", "points": 30 },
+        { "text": "Coyote", "points": 25 },
+        { "text": "Araña", "points": 20 },
+        { "text": "Halcón", "points": 15 },
+        { "text": "Búho", "points": 10 },
+        { "text": "Liebre", "points": 5 }
+    ]
+},
+{
+    "question": "Un personaje famoso de Marvel",
+    "answers": [
+        { "text": "Spider-Man", "points": 50 },
+        { "text": "Iron Man", "points": 45 },
+        { "text": "Capitán América", "points": 40 },
+        { "text": "Thor", "points": 35 },
+        { "text": "Hulk", "points": 30 },
+        { "text": "Black Widow", "points": 25 },
+        { "text": "Doctor Strange", "points": 20 },
+        { "text": "Black Panther", "points": 15 },
+        { "text": "Ant-Man", "points": 10 },
+        { "text": "Wolverine", "points": 5 }
+    ]
+},
+{
+    "question": "Un postre helado",
+    "answers": [
+        { "text": "Helado", "points": 50 },
+        { "text": "Paleta", "points": 45 },
+        { "text": "Sundae", "points": 40 },
+        { "text": "Gelato", "points": 35 },
+        { "text": "Granizado", "points": 30 },
+        { "text": "Popsicle", "points": 25 },
+        { "text": "Bombón helado", "points": 20 },
+        { "text": "Frozen yogurt", "points": 15 },
+        { "text": "Sorbet", "points": 10 },
+        { "text": "Affogato", "points": 5 }
+    ]
+},
+{
+    "question": "Un país de América del Sur",
+    "answers": [
+        { "text": "Brasil", "points": 50 },
+        { "text": "Argentina", "points": 45 },
+        { "text": "Chile", "points": 40 },
+        { "text": "Colombia", "points": 35 },
+        { "text": "Perú", "points": 30 },
+        { "text": "Uruguay", "points": 25 },
+        { "text": "Ecuador", "points": 20 },
+        { "text": "Venezuela", "points": 15 },
+        { "text": "Bolivia", "points": 10 },
+        { "text": "Paraguay", "points": 5 }
+    ]
+},
+{
+    "question": "Una película de acción famosa",
+    "answers": [
+        { "text": "Misión Imposible", "points": 50 },
+        { "text": "Rápido y Furioso", "points": 45 },
+        { "text": "Avengers", "points": 40 },
+        { "text": "Matrix", "points": 35 },
+        { "text": "Terminator", "points": 30 },
+        { "text": "John Wick", "points": 25 },
+        { "text": "Jurassic Park", "points": 20 },
+        { "text": "Mad Max", "points": 15 },
+        { "text": "Gladiador", "points": 10 },
+        { "text": "Star Wars", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en el bosque",
+    "answers": [
+        { "text": "Zorro", "points": 50 },
+        { "text": "Ciervo", "points": 45 },
+        { "text": "Oso", "points": 40 },
+        { "text": "Lobo", "points": 35 },
+        { "text": "Mapache", "points": 30 },
+        { "text": "Tejón", "points": 25 },
+        { "text": "Búho", "points": 20 },
+        { "text": "Erizo", "points": 15 },
+        { "text": "Jabalí", "points": 10 },
+        { "text": "Castor", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de pan popular",
+    "answers": [
+        { "text": "Baguette", "points": 50 },
+        { "text": "Pan de molde", "points": 45 },
+        { "text": "Pan integral", "points": 40 },
+        { "text": "Croissant", "points": 35 },
+        { "text": "Pan francés", "points": 30 },
+        { "text": "Pan de centeno", "points": 25 },
+        { "text": "Pan dulce", "points": 20 },
+        { "text": "Pan de pita", "points": 15 },
+        { "text": "Focaccia", "points": 10 },
+        { "text": "Pan de maíz", "points": 5 }
+    ]
+},
+{
+    "question": "Un superhéroe de DC",
+    "answers": [
+        { "text": "Superman", "points": 50 },
+        { "text": "Batman", "points": 45 },
+        { "text": "Wonder Woman", "points": 40 },
+        { "text": "Flash", "points": 35 },
+        { "text": "Green Lantern", "points": 30 },
+        { "text": "Aquaman", "points": 25 },
+        { "text": "Cyborg", "points": 20 },
+        { "text": "Shazam", "points": 15 },
+        { "text": "Hawkman", "points": 10 },
+        { "text": "Martian Manhunter", "points": 5 }
+    ]
+},
+{
+    "question": "Una verdura de hoja verde",
+    "answers": [
+        { "text": "Lechuga", "points": 50 },
+        { "text": "Espinaca", "points": 45 },
+        { "text": "Acelga", "points": 40 },
+        { "text": "Kale", "points": 35 },
+        { "text": "Berza", "points": 30 },
+        { "text": "Rúcula", "points": 25 },
+        { "text": "Col rizada", "points": 20 },
+        { "text": "Brotes de soja", "points": 15 },
+        { "text": "Endibia", "points": 10 },
+        { "text": "Hojas de mostaza", "points": 5 }
+    ]
+},
+{
+    "question": "Un lugar famoso por su historia",
+    "answers": [
+        { "text": "Egipto", "points": 50 },
+        { "text": "Grecia", "points": 45 },
+        { "text": "Roma", "points": 40 },
+        { "text": "China", "points": 35 },
+        { "text": "México", "points": 30 },
+        { "text": "India", "points": 25 },
+        { "text": "Perú", "points": 20 },
+        { "text": "Turquía", "points": 15 },
+        { "text": "Irak", "points": 10 },
+        { "text": "Israel", "points": 5 }
+    ]
+},
+{
+    "question": "Un instrumento de cuerda",
+    "answers": [
+        { "text": "Guitarra", "points": 50 },
+        { "text": "Violín", "points": 45 },
+        { "text": "Piano", "points": 40 },
+        { "text": "Arpa", "points": 35 },
+        { "text": "Ukelele", "points": 30 },
+        { "text": "Contrabajo", "points": 25 },
+        { "text": "Chelo", "points": 20 },
+        { "text": "Laúd", "points": 15 },
+        { "text": "Mandolina", "points": 10 },
+        { "text": "Bandurria", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en la Antártida",
+    "answers": [
+        { "text": "Pingüino", "points": 50 },
+        { "text": "Foca", "points": 45 },
+        { "text": "Orca", "points": 40 },
+        { "text": "Ballena", "points": 35 },
+        { "text": "Krill", "points": 30 },
+        { "text": "Albatros", "points": 25 },
+        { "text": "Leopardo marino", "points": 20 },
+        { "text": "Elefante marino", "points": 15 },
+        { "text": "Petrel", "points": 10 },
+        { "text": "Morsa", "points": 5 }
+    ]
+},
+{
+    "question": "Una red social popular",
+    "answers": [
+        { "text": "Facebook", "points": 50 },
+        { "text": "Instagram", "points": 45 },
+        { "text": "TikTok", "points": 40 },
+        { "text": "Twitter/X", "points": 35 },
+        { "text": "Snapchat", "points": 30 },
+        { "text": "LinkedIn", "points": 25 },
+        { "text": "Pinterest", "points": 20 },
+        { "text": "Reddit", "points": 15 },
+        { "text": "WhatsApp", "points": 10 },
+        { "text": "YouTube", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su café",
+    "answers": [
+        { "text": "Colombia", "points": 50 },
+        { "text": "Brasil", "points": 45 },
+        { "text": "Etiopía", "points": 40 },
+        { "text": "Vietnam", "points": 35 },
+        { "text": "México", "points": 30 },
+        { "text": "Guatemala", "points": 25 },
+        { "text": "Costa Rica", "points": 20 },
+        { "text": "Perú", "points": 15 },
+        { "text": "Indonesia", "points": 10 },
+        { "text": "Honduras", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal de la selva amazónica",
+    "answers": [
+        { "text": "Jaguar", "points": 50 },
+        { "text": "Mono", "points": 45 },
+        { "text": "Anaconda", "points": 40 },
+        { "text": "Tucán", "points": 35 },
+        { "text": "Perezoso", "points": 30 },
+        { "text": "Delfín rosado", "points": 25 },
+        { "text": "Caimán", "points": 20 },
+        { "text": "Tapir", "points": 15 },
+        { "text": "Iguana", "points": 10 },
+        { "text": "Armadillo", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de queso popular",
+    "answers": [
+        { "text": "Mozzarella", "points": 50 },
+        { "text": "Cheddar", "points": 45 },
+        { "text": "Parmesano", "points": 40 },
+        { "text": "Brie", "points": 35 },
+        { "text": "Gouda", "points": 30 },
+        { "text": "Roquefort", "points": 25 },
+        { "text": "Manchego", "points": 20 },
+        { "text": "Feta", "points": 15 },
+        { "text": "Queso crema", "points": 10 },
+        { "text": "Camembert", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en la sabana",
+    "answers": [
+        { "text": "León", "points": 50 },
+        { "text": "Elefante", "points": 45 },
+        { "text": "Jirafa", "points": 40 },
+        { "text": "Cebra", "points": 35 },
+        { "text": "Rinoceronte", "points": 30 },
+        { "text": "Hiena", "points": 25 },
+        { "text": "Búfalo", "points": 20 },
+        { "text": "Guepardo", "points": 15 },
+        { "text": "Avestruz", "points": 10 },
+        { "text": "Suricato", "points": 5 }
+    ]
+},
+{
+    "question": "Un continente",
+    "answers": [
+        { "text": "África", "points": 50 },
+        { "text": "Asia", "points": 45 },
+        { "text": "Europa", "points": 40 },
+        { "text": "América", "points": 35 },
+        { "text": "Oceanía", "points": 30 },
+        { "text": "Antártida", "points": 25 },
+        { "text": "América del Norte", "points": 20 },
+        { "text": "América del Sur", "points": 15 },
+        { "text": "Sudeste Asiático", "points": 10 },
+        { "text": "Caribe", "points": 5 }
+    ]
+},
+{
+    "question": "Un instrumento de viento",
+    "answers": [
+        { "text": "Flauta", "points": 50 },
+        { "text": "Saxofón", "points": 45 },
+        { "text": "Trompeta", "points": 40 },
+        { "text": "Clarinete", "points": 35 },
+        { "text": "Trombón", "points": 30 },
+        { "text": "Oboe", "points": 25 },
+        { "text": "Fagot", "points": 20 },
+        { "text": "Corneta", "points": 15 },
+        { "text": "Armónica", "points": 10 },
+        { "text": "Didgeridoo", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de sopa popular",
+    "answers": [
+        { "text": "Sopa de pollo", "points": 50 },
+        { "text": "Minestrone", "points": 45 },
+        { "text": "Sopa de verduras", "points": 40 },
+        { "text": "Sopa de fideos", "points": 35 },
+        { "text": "Crema de champiñones", "points": 30 },
+        { "text": "Caldo de res", "points": 25 },
+        { "text": "Ramen", "points": 20 },
+        { "text": "Sopa de tortilla", "points": 15 },
+        { "text": "Gazpacho", "points": 10 },
+        { "text": "Pho", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su pizza",
+    "answers": [
+        { "text": "Italia", "points": 50 },
+        { "text": "Estados Unidos", "points": 45 },
+        { "text": "México", "points": 40 },
+        { "text": "España", "points": 35 },
+        { "text": "Argentina", "points": 30 },
+        { "text": "Francia", "points": 25 },
+        { "text": "Brasil", "points": 20 },
+        { "text": "Alemania", "points": 15 },
+        { "text": "Canadá", "points": 10 },
+        { "text": "Reino Unido", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal marino",
+    "answers": [
+        { "text": "Delfín", "points": 50 },
+        { "text": "Tiburón", "points": 45 },
+        { "text": "Ballena", "points": 40 },
+        { "text": "Pulpo", "points": 35 },
+        { "text": "Medusa", "points": 30 },
+        { "text": "Caballito de mar", "points": 25 },
+        { "text": "Estrella de mar", "points": 20 },
+        { "text": "Crustáceo", "points": 15 },
+        { "text": "Foca", "points": 10 },
+        { "text": "Tortuga marina", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de chocolate",
+    "answers": [
+        { "text": "Chocolate negro", "points": 50 },
+        { "text": "Chocolate con leche", "points": 45 },
+        { "text": "Chocolate blanco", "points": 40 },
+        { "text": "Chocolate amargo", "points": 35 },
+        { "text": "Chocolate relleno", "points": 30 },
+        { "text": "Chocolate con almendras", "points": 25 },
+        { "text": "Chocolate con avellanas", "points": 20 },
+        { "text": "Chocolate en barra", "points": 15 },
+        { "text": "Chocolate con caramelo", "points": 10 },
+        { "text": "Chocolate artesanal", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal salvaje de África",
+    "answers": [
+        { "text": "León", "points": 50 },
+        { "text": "Elefante", "points": 45 },
+        { "text": "Jirafa", "points": 40 },
+        { "text": "Cebra", "points": 35 },
+        { "text": "Rinoceronte", "points": 30 },
+        { "text": "Hiena", "points": 25 },
+        { "text": "Hipopótamo", "points": 20 },
+        { "text": "Guepardo", "points": 15 },
+        { "text": "Avestruz", "points": 10 },
+        { "text": "Búfalo africano", "points": 5 }
+    ]
+},
+{
+    "question": "Un personaje famoso de Disney",
+    "answers": [
+        { "text": "Mickey Mouse", "points": 50 },
+        { "text": "Donald", "points": 45 },
+        { "text": "Goofy", "points": 40 },
+        { "text": "Ariel", "points": 35 },
+        { "text": "Simba", "points": 30 },
+        { "text": "Aladdín", "points": 25 },
+        { "text": "Elsa", "points": 20 },
+        { "text": "Anna", "points": 15 },
+        { "text": "Mulan", "points": 10 },
+        { "text": "Peter Pan", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de sopa instantánea",
+    "answers": [
+        { "text": "Ramen", "points": 50 },
+        { "text": "Sopa de fideos", "points": 45 },
+        { "text": "Sopa de pollo", "points": 40 },
+        { "text": "Minestrone", "points": 35 },
+        { "text": "Sopa de verduras", "points": 30 },
+        { "text": "Pho", "points": 25 },
+        { "text": "Sopa de tortilla", "points": 20 },
+        { "text": "Caldo de res", "points": 15 },
+        { "text": "Sopa de miso", "points": 10 },
+        { "text": "Sopa de mariscos", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de helado",
+    "answers": [
+        { "text": "Crema", "points": 50 },
+        { "text": "Sorbet", "points": 45 },
+        { "text": "Gelato", "points": 40 },
+        { "text": "Paleta", "points": 35 },
+        { "text": "Sundae", "points": 30 },
+        { "text": "Frozen yogurt", "points": 25 },
+        { "text": "Affogato", "points": 20 },
+        { "text": "Helado de frutas", "points": 15 },
+        { "text": "Helado artesanal", "points": 10 },
+        { "text": "Bombón helado", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por sus castillos",
+    "answers": [
+        { "text": "Alemania", "points": 50 },
+        { "text": "Francia", "points": 45 },
+        { "text": "Escocia", "points": 40 },
+        { "text": "Inglaterra", "points": 35 },
+        { "text": "España", "points": 30 },
+        { "text": "Italia", "points": 25 },
+        { "text": "Austria", "points": 20 },
+        { "text": "República Checa", "points": 15 },
+        { "text": "Irlanda", "points": 10 },
+        { "text": "Portugal", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en el Ártico",
+    "answers": [
+        { "text": "Oso polar", "points": 50 },
+        { "text": "Foca", "points": 45 },
+        { "text": "Ballena", "points": 40 },
+        { "text": "Pingüino (aunque vive en el sur)", "points": 35 },
+        { "text": "Zorro ártico", "points": 30 },
+        { "text": "Búho nival", "points": 25 },
+        { "text": "León marino", "points": 20 },
+        { "text": "Morsa", "points": 15 },
+        { "text": "Beluga", "points": 10 },
+        { "text": "Narval", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de bebida alcohólica",
+    "answers": [
+        { "text": "Cerveza", "points": 50 },
+        { "text": "Vino", "points": 45 },
+        { "text": "Tequila", "points": 40 },
+        { "text": "Whisky", "points": 35 },
+        { "text": "Vodka", "points": 30 },
+        { "text": "Ron", "points": 25 },
+        { "text": "Brandy", "points": 20 },
+        { "text": "Champán", "points": 15 },
+        { "text": "Sake", "points": 10 },
+        { "text": "Gin", "points": 5 }
+    ]
+},
+{
+    "question": "Un deporte de pelota",
+    "answers": [
+        { "text": "Fútbol", "points": 50 },
+        { "text": "Básquetbol", "points": 45 },
+        { "text": "Voleibol", "points": 40 },
+        { "text": "Béisbol", "points": 35 },
+        { "text": "Tenis", "points": 30 },
+        { "text": "Golf", "points": 25 },
+        { "text": "Rugby", "points": 20 },
+        { "text": "Handball", "points": 15 },
+        { "text": "Críquet", "points": 10 },
+        { "text": "Ping pong", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en el agua dulce",
+    "answers": [
+        { "text": "Pez", "points": 50 },
+        { "text": "Cangrejo de río", "points": 45 },
+        { "text": "Rana", "points": 40 },
+        { "text": "Tortuga", "points": 35 },
+        { "text": "Carpa", "points": 30 },
+        { "text": "Anguila", "points": 25 },
+        { "text": "Trucha", "points": 20 },
+        { "text": "Bagre", "points": 15 },
+        { "text": "Salmón", "points": 10 },
+        { "text": "Nutria", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su chocolate",
+    "answers": [
+        { "text": "Suiza", "points": 50 },
+        { "text": "Bélgica", "points": 45 },
+        { "text": "México", "points": 40 },
+        { "text": "Francia", "points": 35 },
+        { "text": "Italia", "points": 30 },
+        { "text": "Alemania", "points": 25 },
+        { "text": "Estados Unidos", "points": 20 },
+        { "text": "España", "points": 15 },
+        { "text": "Países Bajos", "points": 10 },
+        { "text": "Austria", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal doméstico",
+    "answers": [
+        { "text": "Perro", "points": 50 },
+        { "text": "Gato", "points": 45 },
+        { "text": "Pez", "points": 40 },
+        { "text": "Pájaro", "points": 35 },
+        { "text": "Conejo", "points": 30 },
+        { "text": "Hámster", "points": 25 },
+        { "text": "Tortuga", "points": 20 },
+        { "text": "Cobaya", "points": 15 },
+        { "text": "Iguana", "points": 10 },
+        { "text": "Erizo", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su tequila",
+    "answers": [
+        { "text": "México", "points": 50 },
+        { "text": "Estados Unidos", "points": 45 },
+        { "text": "España", "points": 40 },
+        { "text": "Italia", "points": 35 },
+        { "text": "Francia", "points": 30 },
+        { "text": "Argentina", "points": 25 },
+        { "text": "Brasil", "points": 20 },
+        { "text": "Alemania", "points": 15 },
+        { "text": "Chile", "points": 10 },
+        { "text": "Perú", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de pasta",
+    "answers": [
+        { "text": "Espagueti", "points": 50 },
+        { "text": "Macarrones", "points": 45 },
+        { "text": "Fusilli", "points": 40 },
+        { "text": "Lasaña", "points": 35 },
+        { "text": "Ravioli", "points": 30 },
+        { "text": "Tagliatelle", "points": 25 },
+        { "text": "Penne", "points": 20 },
+        { "text": "Fettuccine", "points": 15 },
+        { "text": "Tortellini", "points": 10 },
+        { "text": "Canelones", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su carne de res",
+    "answers": [
+        { "text": "Argentina", "points": 50 },
+        { "text": "Estados Unidos", "points": 45 },
+        { "text": "Brasil", "points": 40 },
+        { "text": "México", "points": 35 },
+        { "text": "Uruguay", "points": 30 },
+        { "text": "Australia", "points": 25 },
+        { "text": "Canadá", "points": 20 },
+        { "text": "Francia", "points": 15 },
+        { "text": "Alemania", "points": 10 },
+        { "text": "España", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por sus carnavales",
+    "answers": [
+        { "text": "Brasil", "points": 50 },
+        { "text": "Trinidad y Tobago", "points": 45 },
+        { "text": "España", "points": 40 },
+        { "text": "Italia", "points": 35 },
+        { "text": "México", "points": 30 },
+        { "text": "Portugal", "points": 25 },
+        { "text": "Colombia", "points": 20 },
+        { "text": "Francia", "points": 15 },
+        { "text": "Alemania", "points": 10 },
+        { "text": "Venecia", "points": 5 }
+    ]
+},
+{
+    "question": "Un instrumento de percusión",
+    "answers": [
+        { "text": "Batería", "points": 50 },
+        { "text": "Tambor", "points": 45 },
+        { "text": "Cajón", "points": 40 },
+        { "text": "Maracas", "points": 35 },
+        { "text": "Xilófono", "points": 30 },
+        { "text": "Triángulo", "points": 25 },
+        { "text": "Pandereta", "points": 20 },
+        { "text": "Timbales", "points": 15 },
+        { "text": "Cencerro", "points": 10 },
+        { "text": "Djembe", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por sus playas",
+    "answers": [
+        { "text": "México", "points": 50 },
+        { "text": "Brasil", "points": 45 },
+        { "text": "Tailandia", "points": 40 },
+        { "text": "España", "points": 35 },
+        { "text": "Australia", "points": 30 },
+        { "text": "Indonesia", "points": 25 },
+        { "text": "Filipinas", "points": 20 },
+        { "text": "Maldivas", "points": 15 },
+        { "text": "Italia", "points": 10 },
+        { "text": "Estados Unidos", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su vino",
+    "answers": [
+        { "text": "Francia", "points": 50 },
+        { "text": "Italia", "points": 45 },
+        { "text": "España", "points": 40 },
+        { "text": "Chile", "points": 35 },
+        { "text": "Argentina", "points": 30 },
+        { "text": "Estados Unidos", "points": 25 },
+        { "text": "Portugal", "points": 20 },
+        { "text": "Australia", "points": 15 },
+        { "text": "Sudáfrica", "points": 10 },
+        { "text": "Alemania", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal de granja",
+    "answers": [
+        { "text": "Vaca", "points": 50 },
+        { "text": "Cerdo", "points": 45 },
+        { "text": "Gallina", "points": 40 },
+        { "text": "Caballo", "points": 35 },
+        { "text": "Oveja", "points": 30 },
+        { "text": "Pato", "points": 25 },
+        { "text": "Cabra", "points": 20 },
+        { "text": "Ganso", "points": 15 },
+        { "text": "Burro", "points": 10 },
+        { "text": "Conejo", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de pizza popular",
+    "answers": [
+        { "text": "Margarita", "points": 50 },
+        { "text": "Pepperoni", "points": 45 },
+        { "text": "Cuatro quesos", "points": 40 },
+        { "text": "Hawaiana", "points": 35 },
+        { "text": "Vegetariana", "points": 30 },
+        { "text": "Barbacoa", "points": 25 },
+        { "text": "Mexicana", "points": 20 },
+        { "text": "Carbonara", "points": 15 },
+        { "text": "Napolitana", "points": 10 },
+        { "text": "Caprese", "points": 5 }
+    ]
+},
+{
+    "question": "Un postre famoso",
+    "answers": [
+        { "text": "Pastel", "points": 50 },
+        { "text": "Helado", "points": 45 },
+        { "text": "Brownie", "points": 40 },
+        { "text": "Flan", "points": 35 },
+        { "text": "Gelatina", "points": 30 },
+        { "text": "Pay", "points": 25 },
+        { "text": "Tarta", "points": 20 },
+        { "text": "Churro", "points": 15 },
+        { "text": "Galleta", "points": 10 },
+        { "text": "Crepa", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su chocolate caliente",
+    "answers": [
+        { "text": "México", "points": 50 },
+        { "text": "Suiza", "points": 45 },
+        { "text": "Bélgica", "points": 40 },
+        { "text": "España", "points": 35 },
+        { "text": "Francia", "points": 30 },
+        { "text": "Italia", "points": 25 },
+        { "text": "Alemania", "points": 20 },
+        { "text": "Estados Unidos", "points": 15 },
+        { "text": "Austria", "points": 10 },
+        { "text": "Holanda", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por sus hamburguesas",
+    "answers": [
+        { "text": "Estados Unidos", "points": 50 },
+        { "text": "México", "points": 45 },
+        { "text": "Alemania", "points": 40 },
+        { "text": "Canadá", "points": 35 },
+        { "text": "Reino Unido", "points": 30 },
+        { "text": "Francia", "points": 25 },
+        { "text": "Brasil", "points": 20 },
+        { "text": "Australia", "points": 15 },
+        { "text": "España", "points": 10 },
+        { "text": "Japón", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vuela",
+    "answers": [
+        { "text": "Pájaro", "points": 50 },
+        { "text": "Murciélago", "points": 45 },
+        { "text": "Águila", "points": 40 },
+        { "text": "Halcon", "points": 35 },
+        { "text": "Búho", "points": 30 },
+        { "text": "Colibrí", "points": 25 },
+        { "text": "Paloma", "points": 20 },
+        { "text": "Gaviota", "points": 15 },
+        { "text": "Pingüino (trampa)", "points": 10 },
+        { "text": "Pavo real", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su arroz",
+    "answers": [
+        { "text": "China", "points": 50 },
+        { "text": "India", "points": 45 },
+        { "text": "Japón", "points": 40 },
+        { "text": "Tailandia", "points": 35 },
+        { "text": "España", "points": 30 },
+        { "text": "México", "points": 25 },
+        { "text": "Italia", "points": 20 },
+        { "text": "Vietnam", "points": 15 },
+        { "text": "Filipinas", "points": 10 },
+        { "text": "Pakistán", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su sushi",
+    "answers": [
+        { "text": "Japón", "points": 50 },
+        { "text": "Estados Unidos", "points": 45 },
+        { "text": "México", "points": 40 },
+        { "text": "Canadá", "points": 35 },
+        { "text": "España", "points": 30 },
+        { "text": "Brasil", "points": 25 },
+        { "text": "Francia", "points": 20 },
+        { "text": "Italia", "points": 15 },
+        { "text": "Tailandia", "points": 10 },
+        { "text": "Reino Unido", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su cerveza",
+    "answers": [
+        { "text": "Alemania", "points": 50 },
+        { "text": "Bélgica", "points": 45 },
+        { "text": "México", "points": 40 },
+        { "text": "Estados Unidos", "points": 35 },
+        { "text": "Países Bajos", "points": 30 },
+        { "text": "Irlanda", "points": 25 },
+        { "text": "República Checa", "points": 20 },
+        { "text": "Reino Unido", "points": 15 },
+        { "text": "Australia", "points": 10 },
+        { "text": "Brasil", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su pizza",
+    "answers": [
+        { "text": "Italia", "points": 50 },
+        { "text": "Estados Unidos", "points": 45 },
+        { "text": "México", "points": 40 },
+        { "text": "España", "points": 35 },
+        { "text": "Argentina", "points": 30 },
+        { "text": "Francia", "points": 25 },
+        { "text": "Brasil", "points": 20 },
+        { "text": "Alemania", "points": 15 },
+        { "text": "Canadá", "points": 10 },
+        { "text": "Reino Unido", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de fruta tropical",
+    "answers": [
+        { "text": "Mango", "points": 50 },
+        { "text": "Piña", "points": 45 },
+        { "text": "Banana", "points": 40 },
+        { "text": "Papaya", "points": 35 },
+        { "text": "Coco", "points": 30 },
+        { "text": "Maracuyá", "points": 25 },
+        { "text": "Aguacate", "points": 20 },
+        { "text": "Guayaba", "points": 15 },
+        { "text": "Lichi", "points": 10 },
+        { "text": "Pitahaya", "points": 5 }
+    ]
+},
+{
+    "question": "Un tipo de sopa popular",
+    "answers": [
+        { "text": "Sopa de pollo", "points": 50 },
+        { "text": "Minestrone", "points": 45 },
+        { "text": "Sopa de verduras", "points": 40 },
+        { "text": "Sopa de fideos", "points": 35 },
+        { "text": "Crema de champiñones", "points": 30 },
+        { "text": "Caldo de res", "points": 25 },
+        { "text": "Ramen", "points": 20 },
+        { "text": "Sopa de tortilla", "points": 15 },
+        { "text": "Gazpacho", "points": 10 },
+        { "text": "Pho", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su chocolate",
+    "answers": [
+        { "text": "Suiza", "points": 50 },
+        { "text": "Bélgica", "points": 45 },
+        { "text": "México", "points": 40 },
+        { "text": "Francia", "points": 35 },
+        { "text": "Italia", "points": 30 },
+        { "text": "Alemania", "points": 25 },
+        { "text": "Estados Unidos", "points": 20 },
+        { "text": "España", "points": 15 },
+        { "text": "Países Bajos", "points": 10 },
+        { "text": "Austria", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su café",
+    "answers": [
+        { "text": "Colombia", "points": 50 },
+        { "text": "Brasil", "points": 45 },
+        { "text": "Etiopía", "points": 40 },
+        { "text": "Vietnam", "points": 35 },
+        { "text": "México", "points": 30 },
+        { "text": "Guatemala", "points": 25 },
+        { "text": "Costa Rica", "points": 20 },
+        { "text": "Perú", "points": 15 },
+        { "text": "Indonesia", "points": 10 },
+        { "text": "Honduras", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal salvaje de América",
+    "answers": [
+        { "text": "Oso", "points": 50 },
+        { "text": "Lobo", "points": 45 },
+        { "text": "Puma", "points": 40 },
+        { "text": "Bisonte", "points": 35 },
+        { "text": "Ciervo", "points": 30 },
+        { "text": "Zorro", "points": 25 },
+        { "text": "Mapache", "points": 20 },
+        { "text": "Coyote", "points": 15 },
+        { "text": "Ocelote", "points": 10 },
+        { "text": "Jaguar", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por sus castillos",
+    "answers": [
+        { "text": "Alemania", "points": 50 },
+        { "text": "Francia", "points": 45 },
+        { "text": "Escocia", "points": 40 },
+        { "text": "Inglaterra", "points": 35 },
+        { "text": "España", "points": 30 },
+        { "text": "Italia", "points": 25 },
+        { "text": "Austria", "points": 20 },
+        { "text": "República Checa", "points": 15 },
+        { "text": "Irlanda", "points": 10 },
+        { "text": "Portugal", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su sushi",
+    "answers": [
+        { "text": "Japón", "points": 50 },
+        { "text": "Estados Unidos", "points": 45 },
+        { "text": "México", "points": 40 },
+        { "text": "Canadá", "points": 35 },
+        { "text": "España", "points": 30 },
+        { "text": "Brasil", "points": 25 },
+        { "text": "Francia", "points": 20 },
+        { "text": "Italia", "points": 15 },
+        { "text": "Tailandia", "points": 10 },
+        { "text": "Reino Unido", "points": 5 }
+    ]
+},
+{
+    "question": "Un animal que vive en el desierto",
+    "answers": [
+        { "text": "Camello", "points": 50 },
+        { "text": "Serpiente", "points": 45 },
+        { "text": "Lagarto", "points": 40 },
+        { "text": "Escorpión", "points": 35 },
+        { "text": "Zorro del desierto", "points": 30 },
+        { "text": "Coyote", "points": 25 },
+        { "text": "Halcón", "points": 20 },
+        { "text": "Avestruz", "points": 15 },
+        { "text": "Araña", "points": 10 },
+        { "text": "Búho del desierto", "points": 5 }
+    ]
+},
+{
+    "question": "Un país famoso por su tequila",
+    "answers": [
+        { "text": "México", "points": 50 },
+        { "text": "Estados Unidos", "points": 45 },
+        { "text": "España", "points": 40 },
+        { "text": "Italia", "points": 35 },
+        { "text": "Francia", "points": 30 },
+        { "text": "Argentina", "points": 25 },
+        { "text": "Brasil", "points": 20 },
+        { "text": "Alemania", "points": 15 },
+        { "text": "Chile", "points": 10 },
+        { "text": "Perú", "points": 5 }
+    ]
+}
+
+
+
+
+
+
+
+
+]
